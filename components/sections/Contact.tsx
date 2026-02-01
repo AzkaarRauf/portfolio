@@ -4,7 +4,7 @@ import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/Button";
 import { SocialLinks } from "@/components/ui/SocialLinks";
 import { personalInfo } from "@/data/personal";
-import { Mail, MapPin } from "lucide-react";
+import { Mail } from "lucide-react";
 
 export function Contact() {
   return (

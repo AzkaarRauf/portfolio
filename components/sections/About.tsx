@@ -1,7 +1,6 @@
 "use client";
 
 import { Section } from "@/components/layout/Section";
-import { personalInfo } from "@/data/personal";
 
 export function About() {
   return (
